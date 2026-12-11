@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Dual scaling and permanental dominance for ordinary immanants of order at least 4,379"
+message: "If you use this preprint or verification suite, please cite it as below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/zxcipo753/lieb-constant-scaling-and-four-thousand-threshold"
+authors:
+  - family-names: "Wu"
+    given-names: "Peiwei"
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: "Peng"
+    given-names: "Qian"
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+keywords:
+  - "Lieb's permanental dominance conjecture"
+  - "immanants"
+  - "permanents"
+  - "symmetric group characters"
+  - "diagonal scaling"
+  - "positive semidefinite matrices"
